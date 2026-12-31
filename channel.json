@@ -1,0 +1,35 @@
+{
+  "channel_name": "YOUR_CHANNEL_NAME",
+  "niche": "YOUR_PRIMARY_NICHE",
+  "target_audience": "One specific viewer, e.g. beginner creators with under 1,000 subscribers trying to break 400 views",
+  "formats": {
+    "long_form": {
+      "enabled": true,
+      "target_length_minutes": "8-12",
+      "cadence_per_week": 1
+    },
+    "shorts": {
+      "enabled": true,
+      "target_length_seconds": "25-55",
+      "cadence_per_week": 3
+    }
+  },
+  "paths": {
+    "voice_profile": "~/.gemini/youtube/voice.md",
+    "fallback_voice_profile": "~/.claude/youtube/voice.md",
+    "swipe_file": "swipe.json"
+  },
+  "constraints": {
+    "speaking_wpm": 150,
+    "dead_air_floor_seconds": 0.45,
+    "min_outlier_multiple": 2.0,
+    "min_videos_per_channel_for_median": 4,
+    "max_thumbnail_words": 3,
+    "target_lufs": -14.0
+  },
+  "compliance": {
+    "never_invent_analytics": true,
+    "never_auto_publish": true,
+    "require_human_approval_gate": true
+  }
+}
